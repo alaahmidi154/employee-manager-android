@@ -15,7 +15,7 @@ Built in **Java** with a local **SQLite** database, so it works fully offline.
 
 ---
 
-## 📸 Screenshots
+##  Screenshots
 
 <p align="center">
   <img src="docs/screenshots/dashboard.jpg" width="220" alt="Dashboard"/>
@@ -31,27 +31,27 @@ Built in **Java** with a local **SQLite** database, so it works fully offline.
   <img src="docs/screenshots/delete-confirm.jpg" width="220" alt="Delete confirmation"/>
 </p>
 
-## ✨ Features
+##  Features
 
-### 📊 Dashboard
+### Dashboard
 - Total number of **employees**, **departments** and **absences today**
 - **Attendance rate** shown as a progress ring (present / total)
 - **Breakdown by department** with a bar for each one
 - **Quick actions:** add an employee, open the list, the departments or today's absentees in one tap
 - Tap the search bar to jump straight into search
 
-### 👤 Employees
+###  Employees
 - Full **CRUD**: add, view, edit and delete employees
 - **Live search** across name, job title, department and phone number (spaces ignored)
 - **Filter chips**: everyone, absent today, or one department
 - **Details screen** with contact information and attendance status
 - **Delete confirmation** dialog so nothing is removed by accident
 
-### 🏢 Departments
+###  Departments
 - List of the departments (IT, HR, Accounting, Marketing) with their head count
 - Tap a department to open its employees, already filtered
 
-### 📝 Smart form
+### Smart form
 One reusable form component (`EmployeeForm`) shared by the *Add* and *Edit* screens, with validation:
 - required first and last name
 - **e-mail format** checked with Android's `Patterns.EMAIL_ADDRESS`
@@ -59,11 +59,11 @@ One reusable form component (`EmployeeForm`) shared by the *Add* and *Edit* scre
 - **hire date** picked with a `DatePickerDialog`
 - department chosen from a **spinner**, plus an **"absent today"** checkbox
 
-### 🧭 Navigation
+###  Navigation
 - **Floating bottom navigation bar** shared across screens: Home · Employees · Departments · Absences, with a central **"+" button** to add an employee from anywhere
 - Screens talk to each other with **Intents and extras** (employee id, filters, edit/delete actions)
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 Activities (Main · Employees · Details · Add · Edit · Departments)
@@ -92,7 +92,7 @@ SQLite database: employees.db
 | `EmployeeDbHelper` | SQLite schema and CRUD queries |
 | `Employee` | Data model |
 
-## 🗄️ Database
+##  Database
 
 Table **`employees`**:
 
@@ -110,11 +110,11 @@ Table **`employees`**:
 
 Queries use **parameterised arguments** (`id = ?`), never string concatenation of user input.
 
-## 🎨 Design
+##  Design
 
 Custom design system instead of the default Material look: warm terracotta accent `#C2552B`, soft beige background, rounded cards, chips and pills, and the **Inter** and **Instrument Serif** typefaces. Every icon and background is a vector drawable.
 
-## 🚀 Run it
+##  Run it
 
 **Requirements:** Android Studio, a device or emulator with Android 7.0 (API 24) or newer
 
@@ -124,7 +124,7 @@ git clone https://github.com/alaahmidi154/employee-manager-android.git
 
 Open the folder in Android Studio, wait for Gradle sync, and press **▶ Run**. The app starts with a few sample employees so you can try everything right away.
 
-## 🎯 What I practised
+##  What I practised
 
 - Building a multi-screen Android app in **Java**
 - **SQLite** persistence with `SQLiteOpenHelper`, cursors and parameterised queries
@@ -133,6 +133,6 @@ Open the folder in Android Studio, wait for Gradle sync, and press **▶ Run**. 
 - Turning raw data into **statistics** for a dashboard
 - Designing a consistent, custom UI with styles and vector drawables
 
-## 👩‍💻 Author
+##  Author
 
 **Alaa Hmidi** · [GitHub](https://github.com/alaahmidi154) · [LinkedIn](https://www.linkedin.com/in/alaa-hmidi/)
