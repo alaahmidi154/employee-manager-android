@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/bottomNav"
+    android:layout_width="match_parent"
+    android:layout_height="104dp"
+    android:layout_gravity="bottom"
+    android:background="@drawable/bg_nav_fade">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="16dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_nav_pill"
+            android:elevation="2dp"
+            android:orientation="horizontal"
+            android:padding="5dp">
+
+        <ImageView
+            android:id="@+id/navHome"
+            android:layout_width="46dp"
+            android:layout_height="46dp"
+            android:clickable="true"
+            android:contentDescription="@string/nav_home"
+            android:focusable="true"
+            android:padding="12dp"
+            android:src="@drawable/ic_home" />
+
+        <ImageView
+            android:id="@+id/navEmployees"
+            android:layout_width="46dp"
+            android:layout_height="46dp"
+            android:layout_marginStart="4dp"
+            android:clickable="true"
+            android:contentDescription="@string/nav_employees"
+            android:focusable="true"
+            android:padding="12dp"
+            android:src="@drawable/ic_people" />
+
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/navAdd"
+            android:layout_width="76dp"
+            android:layout_height="76dp"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="12dp"
+            android:background="@drawable/bg_fab_accent"
+            android:clickable="true"
+            android:contentDescription="@string/add"
+            android:elevation="4dp"
+            android:focusable="true"
+            android:padding="25dp"
+            android:src="@drawable/ic_add"
+            android:tint="@color/on_accent" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_nav_pill"
+            android:elevation="2dp"
+            android:orientation="horizontal"
+            android:padding="5dp">
+
+        <ImageView
+            android:id="@+id/navDepartments"
+            android:layout_width="46dp"
+            android:layout_height="46dp"
+            android:clickable="true"
+            android:contentDescription="@string/nav_departments"
+            android:focusable="true"
+            android:padding="12dp"
+            android:src="@drawable/ic_business" />
+
+        <ImageView
+            android:id="@+id/navAbsents"
+            android:layout_width="46dp"
+            android:layout_height="46dp"
+            android:layout_marginStart="4dp"
+            android:clickable="true"
+            android:contentDescription="@string/nav_absents"
+            android:focusable="true"
+            android:padding="12dp"
+            android:src="@drawable/ic_event_busy" />
+
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>
